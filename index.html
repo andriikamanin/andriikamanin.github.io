@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrii Kamanin — Java Backend Developer</title>
+  <meta name="description" content="Andrii Kamanin, Java Backend Developer: Java 21, Spring Boot, PostgreSQL, Redis, Kafka, Docker, gRPC. ~2 years of commercial experience. Open to work.">
+  <meta property="og:title" content="Andrii Kamanin — Java Backend Developer">
+  <meta property="og:description" content="Java 21 · Spring Boot · PostgreSQL · Redis · Kafka · Docker · gRPC">
+  <style>
+    :root {
+      --bg: #0f1115; --card: #171a21; --text: #e6e8ee; --muted: #9aa3b2;
+      --accent: #f89820; --accent2: #5382a1; --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f7f8fa; --card: #ffffff; --text: #1b1f27; --muted: #5b6474; --border: #e3e6ec; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+           background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+    nav { position: sticky; top: 0; background: color-mix(in srgb, var(--bg) 88%, transparent);
+          backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); z-index: 10; }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+    nav .logo { font-weight: 700; color: var(--text); }
+    nav ul { display: flex; gap: 20px; list-style: none; }
+    nav ul a { color: var(--muted); font-size: 0.95rem; }
+    header { padding: 80px 0 56px; }
+    header h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.2; }
+    header .role { color: var(--accent); font-weight: 600; font-size: 1.2rem; margin: 8px 0 16px; }
+    header p { color: var(--muted); max-width: 640px; }
+    .badge { display: inline-block; margin-bottom: 18px; padding: 4px 12px; border-radius: 999px;
+             border: 1px solid #2e7d32; color: #4caf50; font-size: 0.85rem; }
+    .facts { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 24px; color: var(--muted); font-size: 0.95rem; }
+    .facts b { color: var(--text); }
+    .btns { display: flex; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
+    .btn { padding: 10px 20px; border-radius: 8px; font-weight: 600; border: 1px solid var(--border); color: var(--text); }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: #111; }
+    .btn:hover { text-decoration: none; opacity: .9; }
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    section > p { color: var(--muted); margin-bottom: 12px; }
+    h2 { font-size: 1.5rem; margin-bottom: 20px; }
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .card h3 { font-size: 1.05rem; margin-bottom: 10px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag { font-size: 0.8rem; padding: 3px 10px; border-radius: 6px; background: color-mix(in srgb, var(--accent2) 20%, transparent); }
+    .projects { display: grid; gap: 16px; }
+    .project .sub { color: var(--muted); font-size: 0.9rem; }
+    .project p { color: var(--muted); margin: 8px 0 12px; }
+    .project ul, .item ul { color: var(--muted); margin: 8px 0 12px 18px; font-size: 0.95rem; }
+    .project .links { display: flex; gap: 16px; margin-top: 14px; font-weight: 600; }
+    .featured { border-color: color-mix(in srgb, var(--accent) 50%, var(--border)); }
+    .timeline .item { margin-bottom: 28px; }
+    .timeline .meta { color: var(--muted); font-size: 0.9rem; }
+    .contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+    footer { padding: 32px 0; color: var(--muted); font-size: 0.85rem; text-align: center; border-top: 1px solid var(--border); }
+    @media (max-width: 600px) { nav ul { gap: 12px; } nav ul li:nth-child(n+4) { display: none; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="#">Andrii Kamanin</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <header>
+      <span class="badge">● Open to work · Remote / Hybrid</span>
+      <h1>Hi, I'm Andrii Kamanin</h1>
+      <div class="role">Java Backend Developer</div>
+      <p>
+        I build secure, scalable backend systems with Java and Spring Boot: REST and gRPC APIs,
+        microservices, event-driven designs with Kafka, caching with Redis, and PostgreSQL.
+        About two years of commercial experience in e-commerce and iGaming.
+      </p>
+      <div class="facts">
+        <span><b>~2 yrs</b> commercial Java</span>
+        <span><b>Java 21</b> · Spring Boot 3</span>
+        <span><b>Prague, CZ</b> · open to remote</span>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="#projects">View projects</a>
+        <!-- Положи резюме в репозиторий как cv.pdf, чтобы кнопка заработала -->
+        <a class="btn" href="cv.pdf" target="_blank">Download CV</a>
+        <a class="btn" href="https://github.com/andriikamanin" target="_blank">GitHub</a>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I'm a backend developer focused on Java and the Spring ecosystem. I've worked on the full backend
+        of an e-commerce platform (products, user accounts, ordering, mock payments, image uploads, admin tools),
+        as well as automated product import, media management and notification systems.
+      </p>
+      <p>
+        I care about maintainable architecture, solid authentication and authorization (JWT, Redis-based token
+        management), and code that is easy to understand and extend. Right now I'm deepening my skills in
+        distributed systems, testing and DevOps, and I'm looking for a team where I can take ownership of real
+        features and grow towards a Middle Backend Engineer.
+      </p>
+      <!-- PLACEHOLDER: языки, например "Languages: Ukrainian (native), English (B2), Italian (...)" -->
+      <!-- <p>Languages: Ukrainian — native · English — B2 · Italian — ...</p> -->
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card project featured">
+          <h3>Distributed Rate Limiter</h3>
+          <div class="sub">Personal project · Mar 2026 – present</div>
+          <p>
+            A production-grade distributed rate limiting and throttling service that runs as a gRPC sidecar
+            in front of microservices, enforcing per-client and per-resource quotas with sub-millisecond decisions.
+          </p>
+          <ul>
+            <li>Token bucket and leaky bucket algorithms executed atomically in Redis via Lua scripts (one round trip, no race conditions).</li>
+            <li>Graceful degradation: if Redis is down, falls back to a lock-free local limiter (CAS on <code>AtomicReference</code>, <code>LongAdder</code>), with configurable fail-open / fail-closed as a last resort.</li>
+            <li>Caffeine negative cache absorbs retry storms for over-quota keys with zero Redis calls.</li>
+            <li>Java 21 virtual threads for the gRPC executor to handle high concurrency on few OS threads.</li>
+            <li>Observability with Micrometer, Prometheus and a Grafana dashboard; load-tested with ghz: up to ~10k RPS on a 4-vCPU VM, p99 under 5 ms at 16 concurrent clients.</li>
+            <li>Unit and integration tests with Testcontainers, including a Redis failover test that kills Redis mid-test; GitHub Actions CI.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java 21</span><span class="tag">gRPC</span><span class="tag">Spring Boot 3</span>
+            <span class="tag">Redis</span><span class="tag">Lua</span><span class="tag">Caffeine</span>
+            <span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Testcontainers</span><span class="tag">Docker</span>
+          </div>
+          <div class="links"><a href="https://github.com/andriikamanin/RateLimiter" target="_blank">GitHub →</a></div>
+        </div>
+
+        <!-- ПРОЕКТ 2: раскомментируй, когда репозиторий будет готов
+        <div class="card project">
+          <h3>Event-Driven Order Platform</h3>
+          <div class="sub">Personal project · 2026</div>
+          <p>Microservices backend for an online store: catalog, orders, payments and notifications communicating through Kafka.</p>
+          <ul>
+            <li>Order → payment → stock flow implemented as a Saga with compensations; Transactional Outbox for reliable event publishing.</li>
+            <li>JWT auth with refresh tokens stored in Redis, API gateway, PostgreSQL per service with Flyway migrations.</li>
+            <li>Idempotent Kafka consumers, dead-letter topics and retries.</li>
+            <li>Docker Compose for the whole stack, GitHub Actions CI, integration tests with Testcontainers.</li>
+          </ul>
+          <div class="tags"><span class="tag">Spring Boot 3</span><span class="tag">Kafka</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span></div>
+          <div class="links"><a href="https://github.com/andriikamanin/[repo]" target="_blank">GitHub →</a></div>
+        </div>
+        -->
+
+        <div class="card project featured">
+          <h3>Wallet &amp; Ledger Service</h3>
+          <div class="sub">Personal project · Dec 2026</div>
+          <p>Player wallet for an iGaming / fintech platform: deposits, bets, wins and withdrawals on a double-entry ledger, with every completed transaction published to Kafka.</p>
+          <ul>
+            <li>No double spending: balance check and debit in one conditional SQL update; 100 parallel bets against a balance of 500 → exactly 50 succeed, balance never negative.</li>
+            <li>Idempotent payments via <code>Idempotency-Key</code> and a unique index: 30 concurrent duplicates of one request move money once.</li>
+            <li>Transactional outbox to Kafka (<code>FOR UPDATE SKIP LOCKED</code>, keyed by wallet for ordering, at-least-once with event ids).</li>
+            <li>Load-tested with k6: ~1,070 req/s, 0 errors, ledger reconciles to zero after 63k transactions. The test exposed an outbox backlog of 39k events, fixed by batch draining.</li>
+            <li>Testcontainers (PostgreSQL, Kafka), Prometheus + Grafana dashboard, Docker Compose, GitHub Actions CI.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">Java 21</span><span class="tag">Spring Boot 3</span><span class="tag">PostgreSQL</span><span class="tag">Kafka</span>
+            <span class="tag">Flyway</span><span class="tag">Testcontainers</span><span class="tag">k6</span><span class="tag">Grafana</span><span class="tag">GitHub Actions</span>
+          </div>
+          <div class="links"><a href="https://github.com/andriikamanin/wallet-ledger" target="_blank">GitHub →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="timeline">
+      <h2>Experience</h2>
+      <div class="item">
+        <h3>Java Developer · iGaming company (under NDA)</h3>
+        <div class="meta">Dec 2025 – Oct 2026 · Full-time · Prague, Czechia · Hybrid</div>
+        <!-- PLACEHOLDER: 2–3 пункта, что делал (без названий и секретов) -->
+        <!-- <ul>
+          <li>What you built, e.g. "Developed backend services for ... using Spring Boot and Kafka"</li>
+          <li>Result or responsibility</li>
+        </ul> -->
+      </div>
+      <div class="item">
+        <h3>Java Developer · Insiel</h3>
+        <div class="meta">Nov 2024 – Dec 2025 · Part-time · Trieste, Italy · Hybrid</div>
+        <ul>
+          <li>Developed and integrated backend components with Java and Spring Boot: REST APIs, JWT authentication and microservices.</li>
+          <li>PostgreSQL for persistence, Redis for caching, Apache Kafka for event-driven communication.</li>
+          <li>File uploads to AWS S3; containerization with Docker.</li>
+          <li>Built features for products, user profiles, orders and admin functionality.</li>
+          <li>Covered code with unit tests (JUnit, Mockito); Git-based workflow.</li>
+        </ul>
+      </div>
+
+      <h2 style="margin-top:36px">Education</h2>
+      <div class="item">
+        <h3>LifeTech ITS Academy — Computer Science</h3>
+        <div class="meta">2022 – 2025 · Italy</div>
+      </div>
+      <div class="item">
+        <h3>Prague University of Economics and Business (VŠE) — Accounting and Finance</h3>
+        <div class="meta">Sep 2026 – Jun 2028 (in progress)</div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Tech stack</h2>
+      <div class="skills">
+        <div class="card"><h3>Languages &amp; core</h3><div class="tags">
+          <span class="tag">Java 17/21</span><span class="tag">OOP</span><span class="tag">Collections</span>
+          <span class="tag">Stream API</span><span class="tag">Concurrency</span><span class="tag">Virtual threads</span></div></div>
+        <div class="card"><h3>Frameworks &amp; APIs</h3><div class="tags">
+          <span class="tag">Spring Boot</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span>
+          <span class="tag">Hibernate</span><span class="tag">REST</span><span class="tag">gRPC</span><span class="tag">JWT</span></div></div>
+        <div class="card"><h3>Data &amp; messaging</h3><div class="tags">
+          <span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">Redis</span>
+          <span class="tag">Apache Kafka</span><span class="tag">Caffeine</span></div></div>
+        <div class="card"><h3>DevOps &amp; testing</h3><div class="tags">
+          <span class="tag">Docker</span><span class="tag">AWS S3</span><span class="tag">Prometheus</span><span class="tag">Grafana</span>
+          <span class="tag">JUnit 5</span><span class="tag">Mockito</span><span class="tag">Testcontainers</span><span class="tag">Git</span><span class="tag">Maven</span></div></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to Java backend roles, remote or hybrid. Feel free to reach out.</p>
+      <div class="contacts">
+        <!-- PLACEHOLDER: email, Telegram, ссылка на LinkedIn -->
+        <div class="card">Email<br><a href="mailto:andrii.kamanin@gmail.com">andrii.kamanin@gmail.com</a></div>
+        <div class="card">Telegram<br><a href="https://t.me/andrew2kp" target="_blank">@andrew2kp</a></div>
+        <!-- <div class="card">LinkedIn<br><a href="https://www.linkedin.com/in/USERNAME" target="_blank">linkedin.com/in/USERNAME</a></div> -->
+        <div class="card">GitHub<br><a href="https://github.com/andriikamanin" target="_blank">github.com/andriikamanin</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Andrii Kamanin</footer>
+</body>
+</html>
